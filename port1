@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Portfólio</title>
+  <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+  <div class="redes"> 
+
+    <a  href="https://www.linkedin.com/in/luaraconrado/" target="_blank"> 
+      <i class="bi bi-linkedin"></i>
+      Linkedin
+
+    </a>
+
+
+    <a  href="https://www.instagram.com/conrado.culture/" target="_blank"> 
+      <i class="bi bi-instagram"></i>
+      Instagram
+    </a>
+
+      <a href="https://www.behance.net/luaraconrado" target="_blank"> 
+        <i class="bi bi-behance"></i>
+      Behance
+    </a>
+
+
+<body>
+  <h1>Luara Conrado</h1>
+  <h2>Desenvolvedora Front-end Jr.</h2>
+
+  <p>Luara Conrado é fundadora da Conrado Consultoria, cursa Especialização em Desenvolvimento de Tecnologias Digitais. É Mestra em Estudos de Cultura Contemporânea pela Universidade Federal de Mato Grosso (Faculdade de Comunicação e Artes/ECCO/UFMT) em 2017. Pós-graduada no MBA em Gestão Estratégica e Inovação na UFMT (2020). Em 2020/2021 cursou o Programa Avançado de Digital Commerce com Especialização em Crossborder no ECommerce Institute (Argentina). Especializada em LIBRAS e Educação Inclusiva (2019) pelo Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT). Graduada em História pela UFMT em 2014.  
+     
+  </p>
+  <img src= "img/foto.jpg" alt="foto em preto e branco de mulher parda com cabelo preso sorrindo, vestindo blusa preta, usando um fones de ouvido com fios brancos e óculos com armação de cor escura" style="width: 300px; height: 400px;">
+  
+  <h2>Conheça outros trabalhos:</h2>
+ <h3>Tentei me editar</h3>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/PqKOTpWZ-dY?si=Q3ut2EBOnVeHqCxT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <nav>
+    <ul>
+    <li> 
+      <a href= "https://www.olhardireto.com.br/conceito/noticias/exibir.asp?id=12274&noticia=museu-da-ufmt-expoe-videoarte-que-evidencia-experiencia-sensorial-como-inclusao-cultural" target="_blank">Expo Multissensorial Senses for All 1</a> 
+    </li>
+      <a href="https://vimeo.com/visualambiance" target="_blank">Expo Multissensorial Senses for All 2</a>
+    </li>
+    <li> <a href="https://www.instagram.com/p/C6UFSvmrvfq/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA%3D%3D" target="_blank">Return to the East: Afro-Asian Culture in Afro-Brazilian Culture</a>
+    </li>
+    <li> Expo Multissensorial</li>
+    </ul>
+ </nav>
+  <p>
+
+  (Site desenvolvido por Luara Conrado. HTML e CSS)</p>
+</body>
+  <script src="script.js"></script>
+</body>
+
+</html>
